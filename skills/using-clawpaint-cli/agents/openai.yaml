@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clawpaint CLI"
+  short_description: "Generate images with the public Clawpaint CLI"
+  default_prompt: "Use $using-clawpaint-cli to generate images, inspect image jobs, or find the right Clawpaint CLI command through built-in help."
